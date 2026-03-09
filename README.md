@@ -74,6 +74,18 @@ http://<domínio-da-aplicação-weathermap>/grafico.php?<parâmetros>
 
 ---
 
+### Consulta por equipamento (toda a banda do dispositivo)
+
+Ao informar apenas o parâmetro `instance`, o script soma o tráfego de **todas as interfaces** do equipamento e exibe o resultado consolidado no gráfico:
+
+```
+http://<domínio>/grafico.php?instance=10.41.1.2
+```
+
+> 💡 Útil para ter uma visão geral da banda total que está passando pelo equipamento, sem filtrar por interface específica.
+
+---
+
 ### Consulta simples (uma porta)
 
 ```
