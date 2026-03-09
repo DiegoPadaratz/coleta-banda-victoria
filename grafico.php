@@ -12,14 +12,14 @@ date_default_timezone_set('America/Fortaleza');
 header('Content-type: image/png');
 
 // Endereço do Prometheus/Victoriametrics
-$ip = '172.17.121.4';
-$porta = '8428';
+$ip = '';
+$porta = '';
 
 // Função para acessar o Prometheus/Victoriametrics
 function consultaPrometheus($url) {
     // Credenciais para acesso ao Prometheus/Victoriametrics
-    $usuario = 'ether';
-    $senha = 'etherconsult';
+    $usuario = '';
+    $senha = '';
 
     $ch = curl_init($url);
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
